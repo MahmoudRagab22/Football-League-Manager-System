@@ -252,13 +252,13 @@ The domain model has been designed following Domain-Driven Design principles and
 
 ## ⚽ League Management Database
 
-![League Database](assets/league-database.png)
+![League Database](assets/images/league-database.PNG)
 
 ---
 
 ## 🔐 Authentication & Identity
 
-![Authentication Database](assets/auth-database.png)
+![Authentication Database](assets/images/auth-database.PNG)
 
 ---
 
@@ -270,11 +270,11 @@ It allows developers to explore, test, and understand every endpoint directly fr
 
 ## Swagger Overview
 
-![Swagger](assets/swagger-1.png)
+![Swagger](assets/images/swagger-1.PNG)
 
 ---
 
-![Swagger](assets/swagger-2.png)
+![Swagger](assets/images/swagger-2.PNG)
 
 ---
 
