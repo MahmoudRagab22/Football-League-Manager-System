@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="LeagueManager.API/LeagueManager.API.csproj" />
+    <Project Path="LeagueManager.Application/LeagueManager.Application.csproj" />
+    <Project Path="LeagueManager.Domain/LeagueManager.Domain.csproj" />
+    <Project Path="LeagueManager.Infrastructure/LeagueManager.Infrastructure.csproj" />
+  </Folder>
+</Solution>
